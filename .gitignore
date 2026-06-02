@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Üretilen çıktılar
+localized.csv
+localized.html

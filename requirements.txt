@@ -1,0 +1,8 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+gspread>=6.0.0         # Google Sheets entegrasyonu (sheets_localize.py)
+
+# LLM sağlayıcıları — yalnızca kullanacağın anahtarınkini kurman yeterli.
+# Kod gerekli paketi tembel (lazy) import eder.
+anthropic>=0.40.0      # ANTHROPIC_API_KEY kullanılıyorsa
+google-genai>=0.3.0    # GEMINI_API_KEY kullanılıyorsa
